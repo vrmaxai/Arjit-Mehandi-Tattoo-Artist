@@ -130,6 +130,11 @@ const TOPICS = {
 
 // Frontend arjit-mehandi-tattoo-lucknow/app/page.js ke exact short chip labels (strict isolation + compact fit)
 const CHIPS = {
+  'All': {
+    id: 'chip_all',
+    text: 'overall mehandi design, bridal & occasion henna, home visit and tattoo/piercing experience at Arjit Mehandi & Tattoo Artist in Lucknow',
+    must: /mehandi|mehndi|henna|tattoo|piercing|design|lucknow|gomti nagar|patrakar puram|stain|artist/i,
+  },
   'Bridal Mehndi': {
     id: 'chip_bridal_mehandi',
     text: 'intricate bridal mehandi (full hands & legs) and bridal henna with fine detailing and rich colour',
