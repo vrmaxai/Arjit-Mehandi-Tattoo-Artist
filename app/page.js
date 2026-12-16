@@ -53,12 +53,12 @@ const CLIENT_CONFIG = {
   logoInitials: "AM",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJP6bysuTjmzkR2DlyqQK9Oh0",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Arjit+Mehandi+%26+Tattoo+Artist+Vikas+Khand+1+Patrakar+Puram+Gomti+Plaza+Gomti+Nagar+Lucknow+Uttar+Pradesh",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/arjitmehandiartist?lqvp=aXh5NnBldmxoaWNs",
+  facebookUrl: "https://www.facebook.com/share/19ijVc64Bu/",
   websiteUrl: "",
   googlePageUrl:
     "https://www.google.com/maps/search/?api=1&query=Arjit+Mehandi+%26+Tattoo+Artist+Gomti+Plaza+Patrakar+Puram+Gomti+Nagar+Lucknow",
